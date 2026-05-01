@@ -1,4 +1,4 @@
-# Elyria Systems — National Cyber Boundary System
+# Veritas Aegis — National Cyber Boundary System
 
 ## First corridor: Critical Access Boundary v1.0.0
 
@@ -6,7 +6,7 @@ A governed execution boundary for high-consequence privileged cyber actions. It 
 
 ## Artifact identity
 
-- Product: Elyria Systems — National Cyber Boundary System
+- Product: Veritas Aegis — National Cyber Boundary System
 - Corridor: Critical Access Boundary v1.0.0
 - Product version: 1.0.0
 - Policy version: critical-access-boundary-v1.0.0
@@ -79,11 +79,12 @@ The canonical operational bridge is documented in OPERATIONAL_BRIDGE.md.
 
 The wrapper does not re-author lower law. It carries governing basis, standing qualification, continuation legitimacy, and receipt-bound replay visibly while remaining derivative of the substrate.
 
-## Foundation lineage
+## License and restricted use
 
-Elyria Systems is the visible product surface for this repository.
+This repository is proprietary. No open-source license is granted.
 
-VA / Veritas Aegis remains the foundation and enforcement lineage beneath the product surface:
-- VA defines the governing foundation.
-- Elyria Systems carries the product identity.
-- Boundary enforcement, receipt binding, and replay remain governed by the declared foundation lineage.
+Viewing this repository does not grant permission to copy, reuse, reverse engineer, clone,
+derive from, commercialize, or implement the architecture, runtime logic, receipt model,
+replay model, governing-basis structure, or execution-boundary system.
+
+See `LICENSE` and `NOTICE`.

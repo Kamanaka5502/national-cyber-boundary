@@ -1,0 +1,23 @@
+ELYRIA SYSTEMS-VA
+Elyria Systems — National Cyber Boundary System
+
+Copyright (c) 2026 ELYRIA SYSTEMS-VA, Samantha Revita, and Terry Snyder.
+All rights reserved.
+
+This repository contains proprietary Elyria Systems execution-boundary technology.
+
+Artifact identity:
+- Product: Elyria Systems — National Cyber Boundary System
+- Corridor: Critical Access Boundary v1.0.0
+- Boundary: privileged_action_commit
+- Governing basis: national-cyber-governing-basis-v1.0.0
+- Policy: critical-access-boundary-v1.0.0
+
+The system governs whether high-consequence privileged cyber actions may bind consequence.
+It is not offensive cyber tooling, exploit automation, intrusion tooling, or surveillance tooling.
+
+No rights are granted by repository access.
+Reverse engineering, cloning, derivative implementation, unauthorized commercial use, and
+weaponization are prohibited.
+
+VA / Veritas Aegis remains the foundation and enforcement lineage beneath the Elyria Systems product surface.
