@@ -1,4 +1,4 @@
-# Veritas Aegis — National Cyber Boundary System
+# Elyria Systems — National Cyber Boundary System
 
 ## First corridor: Critical Access Boundary v1.0.0
 
@@ -6,7 +6,7 @@ A governed execution boundary for high-consequence privileged cyber actions. It 
 
 ## Artifact identity
 
-- Product: Veritas Aegis — National Cyber Boundary System
+- Product: Elyria Systems — National Cyber Boundary System
 - Corridor: Critical Access Boundary v1.0.0
 - Product version: 1.0.0
 - Policy version: critical-access-boundary-v1.0.0
