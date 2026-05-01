@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "veritas-aegis-cyber"
 version = "1.0.0"
-description = "Veritas Aegis — National Cyber Boundary System: Critical Access Boundary v1.0.0"
+description = "Elyria Systems — National Cyber Boundary System: Critical Access Boundary v1.0.0"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
