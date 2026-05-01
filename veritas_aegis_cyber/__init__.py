@@ -1,4 +1,4 @@
-PRODUCT = "Veritas Aegis — National Cyber Boundary System"
+PRODUCT = "Elyria Systems — National Cyber Boundary System"
 CORRIDOR = "Critical Access Boundary v1.0.0"
 PRODUCT_VERSION = "1.0.0"
 POLICY_VERSION = "critical-access-boundary-v1.0.0"

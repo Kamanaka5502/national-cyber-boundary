@@ -1,10 +1,10 @@
-# Veritas Aegis — National Cyber Boundary System
+# Elyria Systems — National Cyber Boundary System
 
 ## Governing Basis for Critical Access Boundary v1.0.0
 
 ## Artifact identity
 
-- Product: Veritas Aegis — National Cyber Boundary System
+- Product: Elyria Systems — National Cyber Boundary System
 - Corridor: Critical Access Boundary v1.0.0
 - Product version: 1.0.0
 - Policy version: critical-access-boundary-v1.0.0

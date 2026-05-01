@@ -1,6 +1,6 @@
 def test_app_title_is_canonical():
     from veritas_aegis_cyber.api import app
-    assert app.title == "Veritas Aegis — National Cyber Boundary System — Critical Access Boundary v1.0.0"
+    assert app.title == "Elyria Systems — National Cyber Boundary System — Critical Access Boundary v1.0.0"
 
 def test_root_includes_governing_basis_and_wrapper_lane():
     from veritas_aegis_cyber.api import root
