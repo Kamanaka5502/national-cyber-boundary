@@ -1,0 +1,35 @@
+Proprietary License and Restricted Use Terms
+
+Copyright (c) 2026 ELYRIA SYSTEMS-VA, Samantha Revita, and Terry Snyder.
+All rights reserved.
+
+This repository and all associated source code, documentation, schemas, tests, examples,
+proof artifacts, runtime logic, architecture, terminology, receipt models, replay models,
+boundary models, governing-basis structures, and derivative works are proprietary.
+
+No license is granted except by explicit written agreement signed by an authorized
+representative of ELYRIA SYSTEMS-VA.
+
+Without prior written permission, you may not:
+
+1. copy, reproduce, publish, distribute, sublicense, sell, rent, lease, or otherwise transfer this material;
+2. modify, adapt, translate, transform, or create derivative works from this material;
+3. reverse engineer, decompile, disassemble, reconstruct, extract, emulate, or infer the underlying architecture, logic, algorithms, models, runtime behavior, receipt structure, replay mechanism, or governing-boundary system;
+4. use this material to build, train, benchmark, compare, clone, approximate, or compete with ELYRIA SYSTEMS-VA, Elyria Systems products, VA / Veritas Aegis foundation technology, or related execution-boundary technology;
+5. remove, obscure, or alter proprietary notices, authorship, artifact identity, governing-basis declarations, receipt-binding declarations, or evidence-manifest records;
+6. use this material for offensive cyber operations, unauthorized access, exploitation, intrusion, surveillance, weaponization, or unlawful activity.
+
+Permitted viewing of this repository, if public or shared, does not grant permission to use,
+copy, implement, reverse engineer, or commercialize any part of the system.
+
+All rights, title, and interest remain with ELYRIA SYSTEMS-VA, Samantha Revita, and Terry Snyder.
+
+Any authorized pilot, evaluation, integration, commercial deployment, or derivative use requires
+a separate written agreement, including explicit scope, permitted use, confidentiality,
+non-reverse-engineering obligations, ownership terms, and termination rights.
+
+THE MATERIAL IS PROVIDED "AS IS" FOR REVIEW ONLY, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, SECURITY,
+NON-INFRINGEMENT, OR OPERATIONAL SUITABILITY.
+
+Unauthorized use is strictly prohibited.
