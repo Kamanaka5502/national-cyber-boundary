@@ -78,3 +78,12 @@ The canonical substrate interface is documented in SUBSTRATE_INTERFACE.md.
 The canonical operational bridge is documented in OPERATIONAL_BRIDGE.md.
 
 The wrapper does not re-author lower law. It carries governing basis, standing qualification, continuation legitimacy, and receipt-bound replay visibly while remaining derivative of the substrate.
+
+## Foundation lineage
+
+Elyria Systems is the visible product surface for this repository.
+
+VA / Veritas Aegis remains the foundation and enforcement lineage beneath the product surface:
+- VA defines the governing foundation.
+- Elyria Systems carries the product identity.
+- Boundary enforcement, receipt binding, and replay remain governed by the declared foundation lineage.
