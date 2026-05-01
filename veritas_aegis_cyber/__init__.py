@@ -1,0 +1,15 @@
+PRODUCT = "Veritas Aegis — National Cyber Boundary System"
+CORRIDOR = "Critical Access Boundary v1.0.0"
+PRODUCT_VERSION = "1.0.0"
+POLICY_VERSION = "critical-access-boundary-v1.0.0"
+BOUNDARY = "privileged_action_commit"
+GOVERNING_BASIS_VERSION = "national-cyber-governing-basis-v1.0.0"
+EVALUATOR_VERSION = "critical-access-evaluator-v1.0.0"
+WRAPPER_BRANCH = "visible_ai_domain_wrapper"
+SUBSTRATE_ROLE = "derivative_of_governing_substrate"
+STANDING_MODEL = "explicit_executable_standing"
+CONTINUATION_MODEL = "receipt_bound_continuation_legitimacy"
+
+SUBSTRATE_INTERFACE = "stable_governing_basis_exposure"
+
+OPERATIONAL_BRIDGE = "lawful_replay_under_identical_law_state_input"

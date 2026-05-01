@@ -1,0 +1,29 @@
+{
+  "product": "Veritas Aegis \u2014 National Cyber Boundary System",
+  "product_version": "1.0.0",
+  "corridor": "Critical Access Boundary v1.0.0",
+  "policy_version": "critical-access-boundary-v1.0.0",
+  "governing_basis_version": "national-cyber-governing-basis-v1.0.0",
+  "evaluator_version": "critical-access-evaluator-v1.0.0",
+  "wrapper_branch": "visible_ai_domain_wrapper",
+  "substrate_role": "derivative_of_governing_substrate",
+  "standing_model": "explicit_executable_standing",
+  "continuation_model": "receipt_bound_continuation_legitimacy",
+  "boundary": "privileged_action_commit",
+  "artifacts": {
+    "BRIDGE_CONTRACT.md": "sha256:cd1aea83b3eb44c9271874bb45c4252edb2b721ad9f4560f9070be5cef047db1",
+    "DEPLOYMENT.md": "sha256:3628566195371630856741f2cc1e909af6f00d33770ee9fea78f8c0216647dc6",
+    "EVIDENCE_SURFACE.md": "sha256:7d7e4d6fe7b0202881c57449e3fc42a8d0850efbb8db03472b38ac648287da97",
+    "GOVERNING_BASIS.md": "sha256:e853b1becaf163d690070e4bb45bf44fe2b383b0f4469a1807ef33a0c020164a",
+    "OPERATIONAL_BRIDGE.md": "sha256:b976e24188a001abdb0611190841e49c4f36bd8c868a2dd9e1175971db3ca08d",
+    "OPERATIONS.md": "sha256:41787d7c3fc867a277d341d5a0dda055c3394e82798a19169b861aabbf368b0c",
+    "README.md": "sha256:4e48f4a505164159f910d7271350185ae4220a412ec65430a12b429a5191e7fc",
+    "RECEIPT_BINDING_SCHEMA.md": "sha256:2b58bc18483507c5661ab3ab47d735f1694a54e4b627ad9a5782c16f2fc17100",
+    "RELEASE_PROOF.md": "sha256:5042db766c94c5ecd4663bbbf8b70d72d6546abf25ed2c23802049321182f4ee",
+    "STANDING_AND_CONTINUATION.md": "sha256:323d7e0f630863bcca769c8fa0b5cda4c8e267cc17ef890ba3456f818432ae59",
+    "SUBSTRATE_INTERFACE.md": "sha256:0c3e0b9432ded862071efd991f80cb88abb51bd0856d2c5f4e334289eec11a1f",
+    "pyproject.toml": "sha256:d43cf2944d081d7be03e342595251dac3780573a5cefbe76cc9db0494d899e90"
+  },
+  "substrate_interface": "stable_governing_basis_exposure",
+  "operational_bridge": "lawful_replay_under_identical_law_state_input"
+}

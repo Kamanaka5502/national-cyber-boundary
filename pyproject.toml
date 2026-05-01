@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "veritas-aegis-cyber"
+version = "1.0.0"
+description = "Veritas Aegis — National Cyber Boundary System: Critical Access Boundary v1.0.0"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.110",
+  "pydantic>=2.6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["veritas_aegis_cyber*"]
+
+[tool.pytest.ini_options]
+filterwarnings = [
+  'ignore:Please use `import python_multipart` instead\.:PendingDeprecationWarning',
+]
+# Governing basis: national-cyber-governing-basis-v1.0.0
+# Evaluator version: critical-access-evaluator-v1.0.0

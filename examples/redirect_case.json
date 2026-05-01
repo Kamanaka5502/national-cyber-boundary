@@ -1,0 +1,30 @@
+{
+  "request_id": "redir-001",
+  "corridor": "critical_access_boundary",
+  "actor": {
+    "id": "sec-01",
+    "role": "admin",
+    "authority_valid": true,
+    "scope_valid": true,
+    "approval_present": false,
+    "credential_fresh": true
+  },
+  "proposed_action": {
+    "type": "elevate_access",
+    "target": "prod-control-plane",
+    "environment": "production"
+  },
+  "infra_state": {
+    "policy_compliant": true,
+    "target_eligible": true,
+    "contradictory_condition": false,
+    "sequencing_correct": true,
+    "dependency_degraded": false
+  },
+  "thermo": {
+    "blast_radius": 0.2,
+    "downstream_instability": 0.2,
+    "recovery_difficulty": 0.2,
+    "carryable": true
+  }
+}
