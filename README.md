@@ -7,14 +7,13 @@ A governed execution boundary for high-consequence privileged cyber actions. It 
 ## Artifact identity
 
 - Product: Elyria Systems — National Cyber Boundary System
-
 - Product: Veritas Aegis — National Cyber Boundary System
 - Corridor: Critical Access Boundary v1.0.0
 - Product version: 1.0.0
 - Policy version: critical-access-boundary-v1.0.0
 - Governing basis version: national-cyber-governing-basis-v1.0.0
 - Evaluator version: critical-access-evaluator-v1.0.0
-- Wrapper branch: visible_ai_domain_wrapper
+- Visible surface: critical_access_enforcement_surface
 - Substrate role: derivative_of_governing_substrate
 - Standing model: explicit_executable_standing
 - Continuation model: receipt_bound_continuation_legitimacy
@@ -24,7 +23,7 @@ A governed execution boundary for high-consequence privileged cyber actions. It 
 
 ## Governing placement
 
-This artifact is the visible wrapper branch. It does not re-author lower law. It remains derivative of the governing substrate and exposes boundary decisions, receipts, and replay surfaces visibly.
+This artifact is the visible enforcement surface for the Critical Access Boundary. It does not re-author lower law. It remains derivative of the governing substrate and exposes boundary decisions, receipts, and replay surfaces visibly.
 
 ### Canonical outcomes
 
@@ -70,16 +69,13 @@ make proof
 
 Replay is valid only under identical law, identical state, and identical input.
 
+The canonical receipt-binding surface is documented in `RECEIPT_BINDING_SCHEMA.md`.
 
-The canonical receipt-binding surface is documented in RECEIPT_BINDING_SCHEMA.md.
+The canonical substrate interface is documented in `SUBSTRATE_INTERFACE.md`.
 
+The canonical operational bridge is documented in `OPERATIONAL_BRIDGE.md`.
 
-The canonical substrate interface is documented in SUBSTRATE_INTERFACE.md.
-
-
-The canonical operational bridge is documented in OPERATIONAL_BRIDGE.md.
-
-The wrapper does not re-author lower law. It carries governing basis, standing qualification, continuation legitimacy, and receipt-bound replay visibly while remaining derivative of the substrate.
+The visible enforcement surface does not re-author lower law. It carries governing basis, standing qualification, continuation legitimacy, and receipt-bound replay visibly while remaining derivative of the substrate.
 
 ## License and restricted use
 
